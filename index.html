@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Master panel</title>
+<meta name="claude:search" content="An interactive top-to-bottom map of the US financial system for reading any market scenario from cause to result. Pick what hit and the backdrop, then walk seven questions while each floor lights up, or walk it blind and get scored. A back-door finder turns results into likely causes. Deep green with lime and coral pipes. A macro reasoning trainer, regime map and market simulator with made-up weights.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#042e28">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Master panel">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#042e28;--deep:#03231f;--panel:#0b473d;--panel2:#125a4d;--ink:#eef6f3;--soft:#b4d2cb;--rule:#ffffff2b;--lime:#d9f2a6;--coral:#ff9a88;--dark:#00352d}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,3.4vw,46px) max(16px,4vw)}.in{max-width:1220px;margin:auto}.alt{background:var(--deep)}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.12;margin:0}h1{font-size:clamp(32px,5vw,44px)}h2{font-size:clamp(25px,3.6vw,34px)}h3{font-size:20px}
+p{margin:8px 0 0;max-width:68ch}a{color:var(--lime)}ul{list-style:none;margin:10px 0 0;padding:0}.soft{color:var(--soft)}.sm{font-size:14px}
+button,select,input{font:600 15px/1.25 Inter,sans-serif;min-height:44px;border:1.5px solid #ffffff4d;border-radius:8px;background:none;color:inherit;padding:8px 13px}
+button{cursor:pointer;text-align:left}button[aria-pressed=true],button.main{background:var(--lime);border-color:var(--lime);color:var(--dark)}button:disabled{cursor:default}
+select{width:100%;background:var(--panel);font-size:16px}input{width:100%;font-size:16px;background:var(--panel)}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.up{color:var(--lime)}.dn{color:var(--coral)}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;align-items:end}.head p{margin-top:4px}.head .row{margin:0}
+.setup{margin-top:18px;border-top:1px solid var(--rule);padding-top:14px}
+.setup label{font-weight:600;font-size:14px;display:block}.setup label select{margin-top:4px}
+.sel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 14px;margin-top:12px}@media(max-width:860px){.sel{grid-template-columns:1fr 1fr}}
+#story{font:700 clamp(20px,2.6vw,26px)/1.25 "Inter Tight",Inter,sans-serif;margin-top:16px;max-width:none}
+.work{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:18px;align-items:start}
+@media(max-width:860px){.work{grid-template-columns:minmax(0,1fr)}.work>#gate{order:-1}}
+#map svg{display:block;width:100%}#map text{font:600 14px Inter,sans-serif;text-anchor:middle}#map .fn{font-weight:400;fill:#b4d2cb;text-anchor:start}
+.nd{cursor:pointer;outline:none}.nd:focus-visible rect{stroke:#fff;stroke-width:3}
+.fl{stroke-linecap:round;animation:f 1.1s linear infinite}@keyframes f{to{stroke-dashoffset:-28}}
+#gate{background:var(--panel);border-radius:14px;padding:18px clamp(14px,2vw,22px) 20px}
+.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-bottom:16px}.steps button{padding:0;text-align:center}
+.steps .ok{border-color:var(--lime);color:var(--lime)}.steps .no{border-color:var(--coral);color:var(--coral)}.steps button.ok[aria-pressed=true],.steps button.no[aria-pressed=true]{color:var(--dark)}
+.ans{font:700 24px/1.18 "Inter Tight",Inter,sans-serif;color:var(--lime);margin-top:12px}
+#gate li{border-top:1px solid var(--rule);padding:8px 0}#gate li b{display:block}
+.tip{background:var(--deep);border-radius:10px;padding:11px 13px;margin-top:14px}.tip b{display:block}
+.opts{display:grid;gap:8px;margin-top:14px}
+.bar{display:grid;grid-template-columns:118px 1fr;gap:10px;align-items:center;margin-top:7px;font-size:15px}.bar i{display:block;height:20px;position:relative;background:linear-gradient(#ffffff59,#ffffff59) 50%/1px 100% no-repeat}.bar i::after{content:"";position:absolute;top:3px;bottom:3px;left:var(--l);width:var(--w);background:var(--c);border-radius:3px}
+#why{margin-top:10px;border-top:1px solid var(--rule);padding-top:14px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}@media(max-width:560px){.cols{grid-template-columns:1fr}}
+#why li{padding:7px 0;border-top:1px solid var(--rule);font-size:15px}#why li b{display:block}
+</style>
+<section class="band"><div class="in">
+<div class="head"><div><h1>Master panel</h1><p class="soft">Enter at the top. Follow the cause down. Name the result last.</p></div>
+<div class="row"><button id="mRead">Read it</button><button id="mBlind">Walk it blind</button></div></div>
+<div class="setup">
+<div id="controls" class="sel"></div>
+<p id="story" aria-live="polite"></p><p id="stand" class="soft"></p>
+</div>
+<div class="work"><div><div id="map"></div><div id="why" aria-live="polite"></div></div><div id="gate" aria-live="polite"></div></div>
+</div></section>
+
+<style>
+.obs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 26px;margin-top:18px}.obs>div{border-top:1px solid var(--rule);padding-top:10px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:6px}.seg button{text-align:center;padding:6px}
+#cause{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 28px;margin-top:22px}#cause>div{border-top:2px solid #ffffff4d;padding-top:12px}
+#split{font:700 20px/1.3 "Inter Tight",Inter,sans-serif;margin-top:20px;max-width:none}
+</style>
+<section class="band alt"><div class="in">
+<h2>Came in the back door?</h2>
+<p>You noticed the result first. That's fine, as long as you turn around. Mark what you can see, and this finds the causes that fit and the one reading that separates them. It uses the backdrop you set above.</p>
+<div class="row" id="bpre"></div><div class="obs" id="obs"></div><p id="split" aria-live="polite"></p><div id="cause"></div>
+</div></section>
+
+<style>
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:0 40px;margin-top:14px}.read li{border-top:1px solid var(--rule);padding:12px 0}.read b{display:block}
+</style>
+<section class="band"><div class="in">
+<h2>Three places this goes further than your notes</h2>
+<ul class="read">
+<li><b>Hot inflation doesn't always steepen the curve</b>Your sheet pairs hot inflation with bear steepening. That's right when the market doubts the Fed. When it believes the Fed will hike, short yields rise most and the curve flattens. Set jobs to "Weak" above and watch it switch.</li>
+<li><b>Risk-off has a third flavor</b>The Capital Ladder has deflationary (Treasuries win) and inflationary (TIPS and gold win). When the shock is the price of money itself, stocks, Treasuries, TIPS and gold can all fall together, and cash wins.</li>
+<li><b>For gold, watch which way the real yield is moving</b>The sign alone misleads. Gold can hold up while the real yield is positive, because fear, a weak dollar and central bank buying pull on it too.</li>
+</ul>
+<h2 style="margin-top:34px">What this panel can't tell you</h2>
+<p>It shows direction and order, not size or timing. The weights are my judgment, not estimates from data, and links between markets change. Use it to reason, not as a trade signal. Your technicals still time the entry.</p>
+<p class="soft">Zoom in: <a href="https://claude.ai/artifact/3AcS1hHfEwawh3M7beQCJH">Money machine</a> for one bank's books, <a href="https://claude.ai/artifact/7jjoDZtwZNF23Yt3m5ov8g">Market plumbing</a> for several levers at once, <a href="https://claude.ai/artifact/PqSEk6Uh53Y8JwTyeBchHx">Capital Ladder</a> for the assets, <a href="https://claude.ai/artifact/6kwvjNsv9byUxP7FK1dipK">Market Read</a> for the mood.</p>
+</div></section>
+<script id="engine">
+// ---- Engine: one source of truth. Every node is the sum of its listed pushes. ----
+const DOORS={
+infl:{n:"Inflation data",at:"infl",f:["Inflation hotter than priced","Inflation cooler than priced"],o:["Hot print","Cool print"],s:["Core CPI rises 0.5% on the month. Forecasts were for 0.3%|0.5%|0.7%.","Core CPI rises just 0.1% on the month. Forecasts were for 0.3%|0.1%|0.0%."]},
+jobs:{n:"Jobs and growth data",at:"jobs",f:["Growth stronger than priced","Growth weaker than priced"],o:["Strong print","Weak print"],s:["Payrolls rise 260,000. Forecasts were for a gain of 120,000|260,000|380,000.","Payrolls fall 90,000. Forecasts were for a gain of 60,000|loss of 90,000|loss of 220,000."]},
+fed:{n:"The Fed itself",at:"fed",f:["The Fed tighter than priced","The Fed easier than priced"],o:["Raises rates","Cuts rates"],s:["The Fed raises rates by 0.50 points. Markets had priced a hike of 0.25|0.50|0.75.","The Fed cuts rates by 0.50 points. Markets had priced a cut of 0.25|0.50|0.75."]},
+supply:{n:"Treasury supply",at:"supply",f:["Bond supply heavier than priced","Bond supply lighter than priced"],o:["More long bonds","Fewer long bonds"],s:["The Treasury adds $30 billion to its long-bond auctions. Dealers expected it to add $10|$30|$50 billion.","The Treasury trims its long-bond auctions by $30 billion. Dealers expected a trim of $10|$30|$50 billion."]},
+world:{n:"Foreign buyers",at:"world",f:["Foreign demand stronger than priced","Foreign demand weaker than priced"],o:["Pile in","Pull back"],s:["Foreign funds buy $90 billion of Treasuries in a month. Desks expected $30|$90|$150 billion.","Foreign funds sell $90 billion of Treasuries in a month. Desks expected sales of $30|$90|$150 billion."]},
+bank:{n:"Banks and lenders",at:"bank",f:["Lender stress worse than priced","Lender stress milder than priced"],o:["Losses appear","Losses recede"],s:["A regional lender reports $4 billion of loan losses. Analysts expected $1|$4|$7 billion.","Banks release $4 billion they had set aside for bad loans. Analysts expected $1|$4|$7 billion."]},
+oil:{n:"Oil and supply shocks",at:"oil",f:["Oil higher than priced","Oil lower than priced"],o:["Oil spikes","Oil drops"],s:["An outage lifts crude by $20 a barrel. Futures had allowed for a rise of $5|$20|$35.","Crude falls $20 a barrel as supply returns. Futures had allowed for a fall of $5|$20|$35."]},
+res:{n:"Cash plumbing",at:"res",f:["Funding cash scarcer than priced","Funding cash looser than priced"],o:["Cash runs short","Fed adds cash"],s:["Overnight repo rates jump 0.30 points above the Fed's floor. Desks expected 0.05|0.30|0.55.","The Fed adds $200 billion of reserves. Desks expected $50|$200|$350 billion."]}};
+const BACK={infl:["Inflation backdrop",{high:"Well above 2%",near:"Near 2%",low:"Below 2%"}],jobs:["Jobs backdrop",{strong:"Solid",soft:"Softening",weak:"Weak"}],credit:["Credit backdrop",{calm:"Calm",stretch:"Priced for perfection",crack:"Already cracking"}],res:["Cash in the system",{ample:"Ample",tight:"Tight"}],crowd:["Positioning",{light:"Balanced",heavy:"Crowded"}]};
+const ORDER=["infl","jobs","oil","supply","world","bank","res","fed","short","be","tp","long","real","spr","usd","stk","ust","cash","gold","lend","spend","price"];
+const TX={
+"infl>fed":"Inflation is one of the Fed's two legal jobs, so a surprise here pulls on the rate directly.","jobs>fed":"Employment is the other job. Weakness argues for cuts, strength removes the case for them.","oil>fed":"The Fed often looks past oil, but it makes cutting harder.","bank>fed":"A credit break threatens jobs, so the Fed leans easier.","res>fed":"The usual answer to a cash squeeze is adding reserves, not changing the policy rate.",
+"fed>short":"The short end is the expected Fed path. It moves before the Fed does.","bank>short":"Scared money hides in short Treasuries.","res>short":"When cash is scarce, borrowing it overnight costs more.",
+"infl>be":"Lenders want more cover for lost buying power. How much more depends on whether they believe the Fed.","jobs>be":"A hotter economy means more pressure on prices, and a cooler one less.","oil>be":"Oil feeds straight into expected inflation.","fed>be":"A tougher Fed means less expected inflation. A softer one means more.","bank>be":"Less credit means less money created and less price pressure.","world>be":"A weaker dollar makes imports dearer, and a stronger one makes them cheaper.",
+"supply>tp":"More long bonds need more buyers, and extra yield is what brings them.","world>tp":"Foreign buyers hold down long yields. When they leave, someone else wants paying more.","infl>tp":"Uncertain inflation makes locking money away riskier.","bank>tp":"Frightened money runs to safe long bonds.","jobs>tp":"Growth fear brings buyers to long bonds. Confidence sends them away.","oil>tp":"Unpredictable prices make long loans riskier.","res>tp":"In a dash for cash, holders sell even their safest bonds.","fed>tp":"Easing while inflation is high makes long lenders nervous.",
+"short>long":"About half of a move in the expected Fed path carries through to long yields.","tp>long":"The extra pay for lending long goes straight into the long yield.",
+"long>real":"Start with the long yield.","be>real":"Then subtract the breakeven. Real yield = nominal yield − breakeven. Never add.",
+"bank>spr":"Lenders that are losing money charge more for risk or stop lending.","jobs>spr":"Weak growth makes defaults likelier. Strong growth makes them less likely.","oil>spr":"Higher costs squeeze weaker companies.","res>spr":"Funding stress forces leveraged holders to sell.","real>spr":"Expensive money makes old debts harder to refinance.",
+"short>usd":"Higher short yields pay more for holding dollars.","world>usd":"Buying US bonds takes dollars. Selling them releases dollars.","spr>usd":"In a scare, the world reaches for dollars.","infl>usd":"A currency losing buying power is less attractive.","real>usd":"A better real return draws money in.","res>usd":"When cash is short, dollars are what everyone needs.",
+"jobs>stk":"Growth drives profits.","real>stk":"Future profits are worth less when safe money pays more. Growth stocks feel it most.","spr>stk":"When credit gets scared, stocks usually follow.","oil>stk":"Dearer energy eats profits.","short>stk":"With inflation already high, good news brings the fear of more hikes.",
+"long>ust":"Bond prices and yields are a seesaw.","short>cash":"Cash and bills pay whatever the short end pays.","stk>cash":"When stocks and bonds fall together, cash is the only shelter left.","res>cash":"In a squeeze, everybody wants cash itself.",
+"real>gold":"Gold pays nothing, so a rising real yield makes it costly to hold.","spr>gold":"Fear brings buyers.","usd>gold":"Gold is priced in dollars, so a stronger dollar weighs on it.","be>gold":"If the Fed isn't trusted to stop inflation, gold is the hedge.","world>gold":"Some of the money leaving Treasuries goes to gold.",
+"real>lend":"The real yield is the rent on money. Higher rent, less borrowing.","spr>lend":"Wider spreads shut weaker borrowers out.","res>lend":"Banks short of cash lend with more care.",
+"lend>spend":"Each new loan creates money that gets spent.","jobs>spend":"Paychecks are spending.","stk>spend":"Owners spend more when they feel richer.",
+"spend>price":"More money chasing the same goods.","infl>price":"The pressure already in the data.","oil>price":"Energy works its way into everything.","usd>price":"A strong dollar makes imports cheaper."};
+function run(door,v,b){
+ const x={},c={};for(const n of ORDER){x[n]=0;c[n]=[]}
+ const add=(n,s,a)=>{if(Math.abs(a)>.012){c[n].push([s,a]);x[n]+=a}};
+ x[DOORS[door].at]=v;
+ const high=b.infl=="high",weak=b.jobs=="weak",doubt=weak&&high||weak&&b.infl!="low",amp={calm:1,stretch:1.35,crack:1.7}[b.credit]*(b.res=="tight"?1.15:1),own=door=="fed";
+ add("fed","infl",x.infl*(x.infl>0?(doubt?.3:.9):.65));
+ add("fed","jobs",x.jobs*(x.jobs>0?(high?.7:.35):(high?.45:.9)));
+ add("fed","oil",x.oil*(doubt?.07:.35));add("fed","bank",-x.bank*(x.bank<0?.3:high?.5:.8));add("fed","res",-x.res*.12);
+ add("short","fed",x.fed*.9);add("short","bank",-x.bank*.12);add("short","res",x.res*.2);
+ add("be","infl",x.infl*(x.infl>0&&doubt?.6:.25));add("be","jobs",x.jobs*.2);add("be","oil",x.oil*(doubt?.55:.35));
+ add("be","fed",own?-x.fed*(x.fed<0&&high?.45:.22):-x.fed*.05);add("be","bank",-x.bank*.33);add("be","world",-x.world*.1);
+ add("tp","supply",x.supply*(b.res=="tight"?.85:.7));add("tp","world",-x.world*.6);add("tp","infl",x.infl*(x.infl>0&&doubt?.42:.1));add("tp","bank",-x.bank*.25);add("tp","jobs",x.jobs*.12);add("tp","oil",x.oil*(doubt?.3:.05));add("tp","res",x.res*.25);
+ if(own&&x.fed<0&&high)add("tp","fed",-x.fed*.33);
+ add("long","short",x.short*.5);add("long","tp",x.tp);
+ add("real","long",x.long);add("real","be",-x.be);
+ const k=a=>a>0?a*amp:a;
+ add("spr","bank",k(x.bank*.95));add("spr","jobs",k(-x.jobs*(x.jobs<0?.6:.3)));add("spr","oil",k(x.oil*.25));add("spr","res",k(x.res*.5));add("spr","real",x.real>0?x.real*.22*amp:x.real*.15);
+ add("usd","short",x.short*.5);add("usd","world",x.world*.7);add("usd","spr",Math.max(x.spr,0)*.25);add("usd","real",x.real*.15);add("usd","res",x.res*.3);if(doubt)add("usd","infl",-x.infl*.3);
+ add("stk","jobs",x.jobs*.45);add("stk","real",-x.real*.6);add("stk","spr",-x.spr*.5);add("stk","oil",-x.oil*.22);if(high&&x.jobs>0)add("stk","short",-x.short*.3);
+ add("ust","long",-x.long*.9);
+ add("cash","short",x.short*(x.short>0?.4:.25));add("cash","res",x.res*.5);add("cash","stk",Math.min(Math.max(-x.stk,0),Math.max(x.long,0))*.7);
+ add("gold","real",-x.real*.6);add("gold","spr",Math.max(x.spr,0)*.2);add("gold","usd",-x.usd*.25);if(doubt)add("gold","be",x.be*.4);add("gold","world",-x.world*.4);
+ add("lend","real",-x.real*.45);add("lend","spr",-x.spr*.5);add("lend","res",-x.res*.15);
+ add("spend","lend",x.lend*.6);add("spend","jobs",x.jobs*.35);add("spend","stk",x.stk*.15);
+ add("price","spend",x.spend*.5);add("price","infl",x.infl*.5);add("price","oil",x.oil*.4);add("price","usd",-x.usd*.15);
+ return{x,c,door,v,b,doubt,high,weak};
+}
+const push=z=>z.dir*({more:1,as:0,less:-.6})[z.vs]*(z.back.crowd=="heavy"?1.4:1);
+function shape(x){const a=x.short,l=x.long,s=l-a;if(Math.max(Math.abs(a),Math.abs(l))<.06)return["none","The curve barely moves"];
+ const bull=(Math.abs(a)>Math.abs(l)?a:l)<0;if(Math.abs(s)<.03)return[bull?"bullP":"bearP",bull?"Yields fall together":"Yields rise together"];
+ return[(bull?"bull":"bear")+(s>0?"S":"F"),(bull?"Bull ":"Bear ")+(s>0?"steepening":"flattening")]}
+function mandate(r){const d=r.door,v=r.v,t=v>0;if(!v)return["none","Neither: it was expected"];
+ if(d=="infl")return t&&r.weak?["both","Both, pulling apart"]:["price",t?"Prices":"Prices, and the threat eases"];
+ if(d=="jobs")return !t&&r.high?["both","Both, pulling apart"]:["jobs",t?"Jobs, and the threat eases":"Jobs"];
+ if(d=="oil")return["both",t?"Both, pulling apart":"Both, and both ease"];
+ if(d=="bank")return r.high&&t?["both","Both, pulling apart"]:["jobs",t?"Jobs, by way of lending":"Jobs, and the threat eases"];
+ return["none",d=="fed"?"Neither: the Fed is the shock":"Neither directly"]}
+function forced(r){const m=mandate(r)[0],f=r.x.fed;if(!r.v)return["stay","Nothing new"];if(m=="both"&&(r.door!="oil"||r.v>0))return["box","It's boxed in"];
+ if(f>.15)return["tight",r.door=="fed"?"It has moved: tighter":"Lean tighter"];if(f<-.15)return["easy",r.door=="fed"?"It has moved: easier":"Lean easier"];return["stay","No forced rate move"]}
+function credit(x){const s=x.spr;return s>.7?["sys","Yes. Spreads widen hard, and it can spread"]:s>.14?["edge","Some. Spreads widen at the weak edge first"]:s<-.14?["narrow","No. Spreads narrow"]:["calm","Not much. Spreads hold steady"]}
+function assets(x){return[["Cash and bills",x.cash+.03],["Treasuries",x.ust],["TIPS",-x.real*.65+x.be*.1],["Investment grade",-x.long*.65-x.spr*.3],["High yield",-x.long*.3-x.spr*.8],["Stocks",x.stk],["Gold",x.gold]].sort((a,b)=>b[1]-a[1])}
+const FAM={"Cash and bills":"cash","Treasuries":"ust","TIPS":"tips","Investment grade":"ust","High yield":"risk","Stocks":"risk","Gold":"tips"};
+function regime(r){const X={strong:.5,soft:-.12,weak:-.55}[r.b.jobs],Y={high:.55,near:-.2,low:-.5}[r.b.infl],q=v=>Math.max(-.92,Math.min(.92,v)),x=q(X+r.x.spend*.7),y=q(Y+r.x.price*.6);
+ const nm=(a,b)=>b>0?(a>0?"Overheating":"Stagflation"):(a>0?"Goldilocks":"Slowdown");
+ const o=r.x.spr>.7?"with a credit event on top":r.x.tp>.4&&r.x.real>.25?"with a long-bond squeeze on top":r.x.real>.25?"with a real-yield squeeze on top":"";return{X,Y,x,y,was:nm(X,Y),now:nm(x,y),o}}
+const SEE={short:"2-year yield",long:"10-year yield",be:"Breakevens",spr:"High-yield spread",usd:"The dollar",gold:"Gold",stk:"Stocks"};
+const sig=v=>Math.max(-1,Math.min(1,v/.3));
+function suspects(back){return Object.keys(DOORS).flatMap(d=>[1,-1].map(s=>({d,s,x:run(d,s,back).x})))}
+function rank(ob,back){const k=Object.keys(ob);return suspects(back).map(c=>({...c,m:1-k.reduce((t,i)=>t+Math.abs(ob[i]-sig(c.x[i])),0)/(2*k.length)})).sort((a,b)=>b.m-a.m)}
+function splitter(a,b,skip){return Object.keys(SEE).filter(k=>!(k in skip)).map(k=>[k,Math.abs(sig(a.x[k])-sig(b.x[k]))]).sort((p,q)=>q[1]-p[1])[0]}
+function lookalike(r){const me=suspects(r.b).filter(c=>c.d!=r.door),s=k=>sig(r.x[k]);return me.map(c=>({...c,e:Object.keys(SEE).reduce((t,k)=>t+Math.abs(s(k)-sig(c.x[k])),0)})).sort((a,b)=>a.e-b.e)[0]}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const N={infl:["Inflation","data"],jobs:["Jobs and","growth"],oil:["Oil and","supply"],supply:["Treasury","supply"],fed:["The Fed"],world:["Foreign","buyers"],bank:["Banks and","lenders"],short:["Short","yields"],be:["Break-","evens"],tp:["Term","premium"],res:["Cash","plumbing"],long:["Long","yields"],real:["Real","yield"],spr:["Credit","spreads"],usd:["The","dollar"],cash:["Cash and","bills"],ust:["Treasury","prices"],gold:["Gold"],stk:["Stocks"],lend:["Borrowing"],spend:["Spending","and jobs"],price:["Everyday","prices"]};
+const nm=k=>N[k].join(" ").replace("- ","");
+const D={infl:"What prices just did, against what was forecast.",jobs:"Whether the economy is adding or losing work.",oil:"Shocks to what can be produced. They push prices up and growth down together.",supply:"How many long bonds the government needs to sell.",fed:"Two jobs: prices near 2% and maximum employment. It's predictable because it must answer whichever one is breached.",world:"Foreign governments and funds that hold Treasuries.",bank:"The ones who create money by lending. Their capital is the limit.",short:"The 2-year and shorter. In effect, the market's forecast of the Fed.",be:"The inflation rate priced into bonds. Nominal yield minus real yield.",tp:"Extra pay for locking money up for years. It lands on the long end.",res:"Reserves, repo, money market funds and the Fed's overnight facilities. Boring until it isn't.",long:"The 10-year and beyond. The market owns this end, not the Fed.",real:"The rent on money after inflation. The true price of money.",spr:"The extra yield risky companies pay over Treasuries. The tripwire.",usd:"The dollar against other currencies.",cash:"How attractive it is to sit in bills and money market funds.",ust:"The price of long Treasuries, opposite to their yield.",gold:"No yield, no issuer. Several forces fight over it.",stk:"Profits, divided by the price of money, times the mood.",lend:"New loans, which create new money.",spend:"What people and firms do with it, months later.",price:"Where it all ends up. Then it becomes the next inflation report."};
+const ROWS=[["infl","jobs","oil","supply"],["fed","world","bank"],["short","be","tp","res"],["long","real","spr","usd"],["cash","ust","gold","stk"],["lend","spend","price"]];
+const FL=["What hit","Who must act","Price of money","What it touches","Where money goes","Later on"];
+const AT={infl:1,jobs:1,oil:1,supply:1,world:1,bank:1,res:1,fed:3,short:4,be:4,tp:4,long:4,real:4,spr:5,usd:6,cash:6,ust:6,gold:6,stk:6,lend:7,spend:7,price:7};
+const EDGES=Object.keys(TX).map(k=>k.split(">"));
+const Q=["What hit, against what was priced?","Which half of the mandate does it threaten?","What is the Fed forced to do?","What does the market price in advance?","Does it reach credit?","Where does money flow?","What regime is this, and what would prove me wrong?"];
+const SKIP=["Name the cause, not the thing you noticed. A price move is never the cause.","Ask this before you think about any asset. It's what makes the Fed predictable.","Ask whether it can act freely. High inflation with weak jobs is a trap, and trapped Feds lose the long end.","Take the short end first, then the long end. They have different owners. Then subtract: real yield = nominal − breakeven.","Falling yields look like good news. Credit is the tiebreaker: spreads narrowing means easing, spreads widening means flight.","Ask which price of money moved. If it's the real yield, stocks and bonds can fall together, and cash wins.","A read you can't be wrong about isn't a read. Say what you'd have to see."];
+const LOOK=["The release against the consensus forecast, plus revisions","Core PCE and CPI. Payrolls, unemployment and jobless claims","Fed funds futures (ZQ) and the Fed's own projections","2-year, 10-year, 30-year, DFII10 and T10YIE","High-yield spread and HYG first, then investment grade and LQD","DXY, gold, the indexes, TLT against bills","Everything below, against what you expected"];
+const back0={infl:"high",jobs:"strong",credit:"calm",res:"ample",crowd:"light"};
+let z={mode:"read",door:"infl",dir:1,vs:"more",back:{...back0},g:1,node:"infl",ob:{long:1},ans:{},opts:null,done:0,seed:1};
+let tally={};try{tally=JSON.parse(localStorage.getItem("mp-tally")||"{}")||{}}catch(e){}
+const blind=()=>z.mode=="blind",seen=k=>!blind()||AT[k]<=z.done;
+const word=v=>{const a=Math.abs(v);return a<.06?"little change":(v>0?"▲ ":"▼ ")+(a>.6?"a lot":a>.2?(v>0?"up":"down"):"a bit")};
+const col=v=>Math.abs(v)<.06?0:v>0?1:-1;
+const facts=()=>{const b=z.back;return`Backdrop: inflation ${BACK.infl[1][b.infl].toLowerCase()}, jobs ${BACK.jobs[1][b.jobs].toLowerCase()}, credit ${BACK.credit[1][b.credit].toLowerCase()}, cash ${BACK.res[1][b.res].toLowerCase()}, positioning ${BACK.crowd[1][b.crowd].toLowerCase()}.`};
+const story=()=>{const t=DOORS[z.door].s[z.dir>0?0:1],m=t.split("|"),i={more:0,as:1,less:2}[z.vs];if(m.length<3)return t;
+ // sentence = lead + first option | second | third + tail
+ const cut=z.door=="jobs"&&z.dir<0?m[0].lastIndexOf(" gain"):m[0].lastIndexOf(" "),lead=m[0].slice(0,cut+1),a=m[0].slice(cut+1);
+ let last=m[2],tail="";const tm=last.match(/^(\$?[\d.,]*\d%?|loss of [\d,]*\d)(.*)$/);if(tm){last=tm[1];tail=tm[2]}
+ return lead+[a,m[1],last][i]+tail};
+const verdict=r=>!r.v?"Nothing new: it was already priced":DOORS[r.door].f[r.v>0?0:1];
+
+function controls(){
+ const sel=(id,l,o,v)=>`<label for="${id}">${l}<select id="${id}">${Object.entries(o).map(([k,t])=>`<option value="${k}"${k==v?" selected":""}>${t}</option>`).join("")}</select></label>`;
+ $("controls").innerHTML=sel("c-door","What hit",Object.fromEntries(Object.entries(DOORS).map(([k,d])=>[k,d.n])),z.door)+sel("c-dir","Which way",{"1":DOORS[z.door].o[0],"-1":DOORS[z.door].o[1]},z.dir)+sel("c-vs","Surprise",{more:"More than priced",as:"Exactly as priced",less:"Less than priced"},z.vs)+Object.entries(BACK).map(([k,b])=>sel("b-"+k,b[0],b[1],z.back[k])).join("");
+ $("controls").hidden=blind();$("stand").hidden=!blind();$("stand").textContent=facts();$("story").textContent=story();
+ $("mRead").setAttribute("aria-pressed",!blind());$("mBlind").setAttribute("aria-pressed",blind());
+}
+function map(r){
+ const W=Math.max(300,$("map").clientWidth),wide=W>600,gut=wide?134:0,g=wide?16:7,w=(W-gut-g*3)/4,h=56,gy=wide?46:42,pos={};
+ ROWS.forEach((row,j)=>{let x=gut;row.forEach(k=>{const bw=k=="fed"?w*2+g:j==5?(W-gut-g*2)/3:w;pos[k]={x,y:j*(h+gy)+3,w:bw,j};x+=bw+g})});
+ const H=6*h+5*gy+52,io={},L=EDGES.map(([a,b])=>{const A=pos[a],B=pos[b],dir=B.j>A.j?"d":B.j<A.j?"u":"s",p=(r.c[b].find(q=>q[0]==a)||[0,0])[1],l={a,b,A,B,dir,p};
+  const pu=(k,s,o,e)=>((io[k+s]??=[]).push({l,o:o.x+o.w/2,e}));pu(a,dir=="u"?"t":"b",B,"x1");pu(b,dir=="d"?"t":"b",A,"x2");return l});
+ for(const k in io){const q=io[k].sort((m,n)=>m.o-n.o),n=pos[k.slice(0,-1)];q.forEach((m,i)=>m.l[m.e]=n.x+n.w*(i+1)/(q.length+1))}
+ let o="";
+ for(const l of L.sort((m,n)=>Math.abs(m.p)-Math.abs(n.p))){
+  const y1=l.dir=="u"?l.A.y:l.A.y+h,y2=l.dir=="d"?l.B.y:l.B.y+h,s=l.dir=="d"?1:-1,yy=y2-7*s,m=l.dir=="s"?26:Math.min(Math.abs(y2-y1)*.5,90)*(l.dir=="d"?1:-1);
+  const d=l.dir=="s"?`M${l.x1} ${y1}C${l.x1} ${y1+m} ${l.x2} ${y2+m} ${l.x2} ${yy}`:`M${l.x1} ${y1}C${l.x1} ${y1+m} ${l.x2} ${y2-m} ${l.x2} ${yy}`;
+  const on=Math.abs(l.p)>.03&&seen(l.b)&&seen(l.a),tie=l.a==z.node||l.b==z.node;
+  if(!on){if(tie||!wide)o+=`<path d="${d}" fill="none" stroke="#fff" stroke-opacity="${tie?.4:.05}" stroke-width="1.5"/>`;else o+=`<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="1.5"/>`;continue}
+  const c=l.p>0?"#d9f2a6":"#ff9a88",sw=Math.min(8,2+Math.abs(l.p)*6);
+  o+=`<g opacity="${tie?1:.5}"><path d="${d}" fill="none" stroke="${c}" stroke-opacity=".45" stroke-width="${sw}"/><path class="fl" d="${d}" fill="none" stroke="${c}" stroke-width="${sw}" stroke-dasharray="0.1 13.9"/><path d="M${l.x2} ${y2}l-5 ${-8*s}h10z" fill="${c}"/></g>`}
+ for(const k in pos){const p=pos[k],v=r.x[k],src=k==DOORS[r.door].at,here=AT[k]==z.g||(z.g==2&&k=="fed")||(z.g==1&&src);let fill="#125a4d",ink="#fff",t="";
+  if(!seen(k)){t="?";fill="#0a3f37";ink="#b4d2cb"}else{const c=col(v);t=AT[k]==1&&!src&&!r.c[k].length?"":word(v);if(c>0){fill="#d9f2a6";ink="#00352d"}if(c<0){fill="#ff9a88";ink="#3a0b02"}}
+  if(k=="fed"&&t!="?"&&t)t={"▲":"tighter","▼":"easier"}[t[0]]?({"▲":"▲ tighter","▼":"▼ easier"})[t[0]]:"holds";
+  const T=k=="fed"||N[k].length==1?[N[k][0],t]:[N[k].join(" ").replace("- ",""),t],one=p.w>150||N[k].length==1,lines=(one?[nm(k),t]:[...N[k],t]).filter(Boolean),fs=one?15:lines.length>2?13:14,lh=one?19:16,y0=p.y+h/2-(lines.length-1)*lh/2+5;
+  o+=`<g class="nd" id="n-${k}" data-n="${k}" tabindex="0" role="button" aria-label="${nm(k)}: ${t||"not moving"}"><rect x="${p.x+1}" y="${p.y}" width="${p.w-2}" height="${h}" rx="9" fill="${fill}" stroke="#fff" stroke-opacity="${z.node==k?1:here?.65:.12}" stroke-width="${z.node==k?3.5:here?2:1}"${here&&z.node!=k?' stroke-dasharray="5 4"':""}/>${lines.map((s,i)=>`<text x="${p.x+p.w/2}" y="${y0+i*lh}" fill="${ink}" style="font-size:${fs}px${i==lines.length-1&&t?";font-weight:400":""}">${s}</text>`).join("")}</g>`}
+ if(wide)FL.forEach((t,j)=>o+=`<text class="fn" x="0" y="${j*(h+gy)+h/2+8}">${t}</text>`);
+ o+=`<text class="fn" x="${gut}" y="${H-4}" style="font-size:13px">↻ ${wide?"Then it becomes next month's data, and starts again at the top.":"Then it's next month's data. Back to the top."}</text>`;
+ $("map").innerHTML=`<svg height="${H}" viewBox="0 0 ${W} ${H}" role="group" aria-label="Map of what drives what">${o}</svg>`;
+}
+function why(r){const k=z.node,open=seen(k),inn=EDGES.filter(e=>e[1]==k),out=EDGES.filter(e=>e[0]==k);
+ const li=(o,t,p)=>`<li><b class="${p>.03&&open?"up":p<-.03&&open?"dn":""}">${p>.03&&open?"▲ ":p<-.03&&open?"▼ ":""}${nm(o)}</b>${t}</li>`,P=(a,b)=>(r.c[b].find(q=>q[0]==a)||[0,0])[1]*(seen(b)?1:0);
+ $("why").innerHTML=`<h3>${nm(k)}</h3><p>${D[k]}</p><div class="cols"><div><p class="soft">Pushed by</p><ul>${inn.map(e=>li(e[0],TX[e.join(">")],P(e[0],k))).join("")||"<li>Nothing upstream. This is a front door.</li>"}</ul></div><div><p class="soft">Pushes on</p><ul>${out.map(e=>li(e[1],TX[e.join(">")],P(k,e[1]))).join("")||"<li>Nothing further down. This is a result, so don't start here.</li>"}</ul></div></div>`}
+// ---- the seven questions ----
+const pick=(r,n,m=3)=>r.c[n].slice().sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,m).map(([s])=>`<li><b>${nm(s)} → ${nm(n).toLowerCase().replace("the fed","the Fed")}</b>${TX[s+">"+n]}</li>`).join("");
+function body(r,g){
+ const x=r.x,v=r.v,d=r.door;let a="",t="",m="";
+ if(g==1){a=verdict(r);t=!v?"The news is what everyone expected, so the price already holds it. The move happened during the wait. Look for what wasn't expected: revisions, guidance, the press conference.":z.vs=="less"?`The headline points one way, but the market had braced for more. The surprise is the difference, so the pressure runs the other way.`:`Reaction ≈ actual − expected. The gap is what has to be repriced, and everything below follows from it.`;if(v&&z.back.crowd=="heavy")t+=" Positioning is crowded, so the move will be bigger than the news deserves."}
+ if(g==2){a=mandate(r)[1];t={none:d=="fed"?"The policy maker surprised the market. Skip the mandate and ask what the move does to the price of money.":v?"This doesn't start with the Fed's two jobs. It enters through the market's side, so don't wait for the Fed to explain it.":"No new threat to either job.",price:v>0?"The 2% goal just got further away.":"Inflation pressure is easing, so the Fed has more room.",jobs:v<0&&d=="jobs"||v>0&&d=="bank"?"The employment side is now the bigger worry.":"The employment side looks safer, which weakens the case for cuts.",both:v>0||d!="oil"?"One job calls for tighter money and the other for easier. Whatever it does, it gives something up.":"Lower energy costs help prices and growth together."}[mandate(r)[0]]}
+ if(g==3){a=forced(r)[1];t={tight:"It has a reason to act and room to do it. The market will assume it does.",easy:"Easing is the direction of least resistance. The market will price it before the meeting.",box:r.doubt&&x.be>.2?"It can't fight inflation without hurting jobs. The market starts to doubt it, and that doubt shows up in breakevens and long yields.":"It leans one way but moves slowly, because the other half of the mandate is in the way.",stay:!v?"No change to the expected path.":d=="res"?"The tool here is adding cash through repo or bill purchases. That's plumbing, not a change of stance.":"The rate stays where it was. Money can still get tighter or looser without the Fed moving at all."}[forced(r)[0]];m=pick(r,"fed")}
+ if(g==4){a=shape(x)[1];const S={bullS:"Short yields fall most because cuts are being priced. Coming off an inverted curve, this usually means trouble arriving, not the all-clear.",bearS:"Long yields rise most. The market's end of the curve is asking to be paid more, and the Fed isn't the cause.",bullF:"Long yields fall most. Buyers want long bonds more than they want cuts.",bearF:"Short yields rise most because hikes are being priced. The market believes the Fed will act.",none:"Nothing has to be repriced.",bearP:"Both ends rise by about the same.",bullP:"Both ends fall by about the same."};t=S[shape(x)[0]];
+  m=["short","long","be","real"].map(k=>`<li><b class="${x[k]>.06?"up":x[k]<-.06?"dn":""}">${nm(k)}: ${word(x[k])}</b>${{short:"The Fed's end.",long:"Half the expected Fed path, plus the term premium.",be:"The inflation part.",real:"What's left after subtracting breakevens. This is the price of money."}[k]}</li>`).join("")}
+ if(g==5){a=credit(x)[1];t={sys:"Watch whether investment grade follows high yield. If it does, this has left the fringe and reached the whole system.",edge:"High yield cracks first because it's the fragile rung. Contained, as long as investment grade stays put.",narrow:"Lenders are more willing. If yields are falling too, this is the good kind of easing.",calm:"No confirmation from credit. Treat any fear in stocks as mood until spreads agree."}[credit(x)[0]];m=pick(r,"spr")}
+ if(g==6){const A=assets(x),top=A[0][0],f=FAM[top];a=!v?"Nowhere new":`Toward ${({"Cash and bills":"cash and bills","Investment grade":"investment grade bonds","High yield":"high-yield bonds","TIPS":"TIPS"})[top]||top.toLowerCase().replace("treasuries","Treasuries")}`;t=!v?"No surprise, no forced flow.":{cash:"The price of money is the problem, so almost everything priced off it falls together. Cash is the shelter that pays you to wait.",ust:"Yields are falling, so existing bonds gain. Check credit to see whether this is relief or fear.",tips:"Inflation cover or insurance is worth more than a fixed payout.",risk:"Money is reaching down the ladder for return."}[f];
+  const mx=Math.max(.35,...A.map(q=>Math.abs(q[1])));m=A.map(([n,s])=>{const wd=Math.abs(s)/mx*49;return`<div class="bar"><span>${n}</span><i style="--l:${s>0?50:50-wd}%;--w:${wd}%;--c:${s>0?"var(--lime)":"var(--coral)"}"></i></div>`}).join("")+`<p class="sm soft">Right of the line gains, left loses. Every buyer has a seller, so money doesn't pour in. Prices adjust until someone will hold each one.</p>`;return{a,t,h:m}}
+ if(g==7){const R=regime(r),c=lookalike(r);a=!v?`Still ${R.was.toLowerCase()}`:(R.now==R.was?"Still "+R.now.toLowerCase():`${R.was} → ${R.now.toLowerCase()}`)+(R.o?", "+R.o:"");
+  const px=q=>150+q*140,py=q=>105-q*95;
+  const h=`<svg viewBox="0 0 300 210" style="display:block;width:100%;max-width:380px;margin-top:12px" role="img" aria-label="${a}"><rect x="10" y="10" width="280" height="190" rx="8" fill="#03231f"/><path d="M150 10V200M10 105H290" stroke="#ffffff4d"/>${[["Stagflation",20,192-162,"start"],["Overheating",282,30,"end"],["Slowdown",20,190,"start"],["Goldilocks",282,190,"end"]].map(q=>`<text x="${q[1]}" y="${q[2]}" fill="#b4d2cb" text-anchor="${q[3]}" style="font:600 14px Inter,sans-serif">${q[0]}</text>`).join("")}<text x="284" y="100" fill="#b4d2cb" text-anchor="end" style="font:13px Inter,sans-serif">growth →</text><text x="156" y="122" fill="#b4d2cb" style="font:13px Inter,sans-serif">↑ inflation</text><path d="M${px(R.X)} ${py(R.Y)}L${px(R.x)} ${py(R.y)}" stroke="#d9f2a6" stroke-width="4"/><circle cx="${px(R.X)}" cy="${py(R.Y)}" r="6" fill="#b4d2cb"/><circle cx="${px(R.x)}" cy="${py(R.y)}" r="9" fill="#d9f2a6"/></svg>`;
+  if(!v)return{a,t:"One expected print doesn't change the weather. Wait for the next surprise.",h};
+  const ex=Object.keys(SEE).filter(k=>Math.abs(x[k])>.1).map(k=>`${SEE[k]} ${x[k]>0?"up":"down"}`).join(", "),sp=splitter(r,c,{}),w=q=>Math.abs(q)<.06?"holds":q>0?"rises":"falls",wm=x[sp[0]],wc=c.x[sp[0]],how=w(wm)==w(wc)?`${w(wm)} ${Math.abs(wm)>Math.abs(wc)?"clearly here and only a little there":"only a little here and clearly there"}`:`${w(wm)} here and ${w(wc)} there`;
+  return{a,t:R.now!=R.was?"This would carry it over the line. One print isn't a regime, though, so wait for a second one to agree.":"One print rarely changes the regime. The dot shows which way it's leaning.",h:h+`<ul><li><b>If this read is right, you should see</b>${ex}.</li><li><b>The nearest lookalike</b>${DOORS[c.d].f[c.s>0?0:1]}. ${SEE[sp[0]]} tells them apart: ${how}.</li><li><b>What the Fed faces next</b>${Math.abs(x.spend)<.08&&Math.abs(x.price)<.08?"Little that's new.":(x.price>.08?"Firmer prices":x.price<-.08?"Softer prices":"Steady prices")+" and "+(x.spend>.08?"stronger spending.":x.spend<-.08?"weaker spending.":"steady spending.")}</li></ul>`}}
+ return{a,t,h:m?`<ul>${m}</ul>`:""}}
+function shuffle(a,s){a=a.slice();for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=Math.floor(s/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function options(r,g){
+ if(g==1){const d=DOORS[r.door],others=Object.keys(DOORS).filter(k=>k!=r.door),o=DOORS[others[z.seed%others.length]].f[z.seed%2];return[shuffle([...d.f,"Nothing new: it was already priced",o],z.seed),verdict(r)]}
+ if(g==2)return[["Prices","Jobs","Both at once","Neither directly"],{price:"Prices",jobs:"Jobs",both:"Both at once",none:"Neither directly"}[mandate(r)[0]]];
+ if(g==3)return[["Lean tighter, or it just did","Lean easier, or it just did","It's boxed in","No forced rate move"],{tight:"Lean tighter, or it just did",easy:"Lean easier, or it just did",box:"It's boxed in",stay:"No forced rate move"}[forced(r)[0]]];
+ if(g==4){const m={bullS:"Bull steepening: short yields fall most",bearS:"Bear steepening: long yields rise most",bullF:"Bull flattening: long yields fall most",bearF:"Bear flattening: short yields rise most"};return[[...Object.values(m),"Both ends move together"],m[shape(r.x)[0]]||"Both ends move together"]}
+ if(g==5){const m={narrow:"No. Spreads narrow",calm:"Not much. Spreads hold",edge:"Some. The weak edge widens",sys:"Yes. Spreads widen hard"};return[Object.values(m),m[credit(r.x)[0]]]}
+ if(g==6){const m={cash:"Cash and bills",ust:"Treasuries and high-grade bonds",tips:"TIPS and gold",risk:"Stocks and high yield"};return[Object.values(m),m[FAM[assets(r.x)[0][0]]]]}
+ const G=["Overheating","Goldilocks","Stagflation","Slowdown"];return[G,regime(r).now]}
+function gate(r){
+ const g=z.g,open=!blind()||z.ans[g]!==undefined,B=open?body(r,g):null;
+ let h=`<div class="steps">${Q.map((q,i)=>{const k=i+1,a=z.ans[k];return`<button id="s${k}" data-g="${k}" aria-label="Question ${k}: ${q}" aria-pressed="${k==g}" class="${blind()&&a?(a.ok?"ok":"no"):""}"${blind()&&k>z.done+1?" disabled style='opacity:.35'":""}>${k}</button>`}).join("")}</div><h3>${Q[g-1]}</h3>`;
+ if(!open){h+=`<div class="opts">${options(r,g)[0].map((o,i)=>`<button data-o="${i}" id="o${i}">${o}</button>`).join("")}</div>${g==7?`<p class="sm soft">Pick the regime it leaves us in. Before you tap, say out loud what would prove you wrong.</p>`:""}<div class="tip"><b>Don't skip</b>${SKIP[g-1]}</div>`}
+ else{const a=z.ans[g];if(blind()&&a)h+=`<p class="${a.ok?"up":"dn"}"><b>${a.ok?"Right.":`You said: ${a.p}. The panel reads it differently.`}</b></p>`;
+  h+=`<div class="ans">${B.a}</div><p>${B.t}</p>${B.h}<div class="tip"><b>Don't skip</b>${SKIP[g-1]}</div><p class="sm soft">Look at: ${LOOK[g-1]}.</p>`;
+  const end=blind()&&(z.done>=7);h+=`<div class="row">${g>1?`<button id="bk">Back</button>`:""}${g<7&&!(blind()&&r.v==0)?`<button id="nx" class="main">Next question</button>`:""}${blind()&&(end||r.v==0)?`<button id="nw" class="main">New case</button>`:""}</div>`;
+  if(blind()&&(g==7&&end||r.v==0)){const n=Object.values(z.ans),ok=n.filter(q=>q.ok).length;h+=`<p><b>${ok} of ${n.length} right.</b> ${slip()}</p><div class="row"><button id="cp">Copy for my rep log</button></div>`}
+  if(blind()&&r.v==0)h+=`<p>That's the whole read. Nothing below has to move, so knowing when to stop is the skill.</p>`}
+ $("gate").innerHTML=h}
+function slip(){const e=Object.entries(tally).filter(q=>q[1][1]>=2).map(([k,[r,t]])=>[k,r/t]).sort((a,b)=>a[1]-b[1])[0];return e&&e[1]<.8?`Across your cases in this browser, question ${e[0]} is where you slip most.`:""}
+function back(){
+ $("bpre").innerHTML=[["Long yields up",{long:1}],["Yields falling",{short:-1,long:-1}],["Stocks down",{stk:-1}],["Gold up",{gold:1}],["Dollar up, stocks down",{usd:1,stk:-1}],["Clear",{}]].map((p,i)=>`<button id="q${i}" data-q='${JSON.stringify(p[1])}'>${p[0]}</button>`).join("");
+ $("obs").innerHTML=Object.entries(SEE).map(([k,n])=>`<div><b>${n}</b><div class="seg">${[[-1,"Down"],[0,"Flat"],[1,"Up"]].map(([v,t])=>`<button id="ob-${k}${v}" data-ob="${k}" data-v="${v}" aria-pressed="${z.ob[k]===v}">${t}</button>`).join("")}</div></div>`).join("");
+ const n=Object.keys(z.ob).length;if(!n){$("split").textContent="Mark at least one reading.";$("cause").innerHTML="";return}
+ const R=rank(z.ob,z.back),say=(c,k)=>{const v=c.x[k];return Math.abs(v)<.06?"flat":v>0?"up":"down"};
+ let t=R.filter(c=>c.m>=R[0].m-.06);const tied=t.length;if(t.length<3)t=R.slice(0,3);
+ const pool=tied>1?R.slice(0,tied):R.slice(0,2),left=Object.keys(SEE).filter(k=>!(k in z.ob)),sp=left.map(k=>{const v=pool.map(c=>sig(c.x[k]));return[k,Math.max(...v)-Math.min(...v)]}).sort((p,q)=>q[1]-p[1])[0],nm2=c=>DOORS[c.d].f[c.s>0?0:1].replace(" than priced","");
+ let tx=tied>1?`${tied} causes fit so far. `:"One cause leads. ";
+ if(!sp)tx+=tied>1?"Prices alone can't split them, so go to the news.":"Check it against the news.";
+ else if(sp[1]<.25)tx+="No price left here splits them, so go to the news.";
+ else{const G={up:[],flat:[],down:[]};pool.forEach(c=>G[say(c,sp[0])].push(nm2(c)));const g=Object.entries(G).filter(q=>q[1].length);
+  tx+=`Check ${SEE[sp[0]].toLowerCase().replace(/^the /,"the ")} next.`+(g.length>1?" "+g.map(([k,v])=>`If ${k}: ${v.join(", ").toLowerCase().replaceAll("the fed","the Fed")}.`).join(" "):" They differ in how hard it moves.")}
+ $("split").textContent=tx;
+ $("cause").innerHTML=t.map((c,i)=>`<div><h3>${DOORS[c.d].f[c.s>0?0:1]}</h3><p>${c.m>=.94?"Fits what you marked.":c.m>.75?"Fits most of what you marked.":"Fits poorly."}</p><p class="soft">It would also mean: ${Object.keys(SEE).filter(k=>!(k in z.ob)&&Math.abs(c.x[k])>.1).map(k=>SEE[k].toLowerCase()+" "+say(c,k)).join(", ")||"nothing further"}.</p><div class="row"><button id="ld${i}" data-ld="${c.d}" data-s="${c.s}">Walk it from the front</button></div></div>`).join("")}
+function draw(){const f=document.activeElement?.id,r=run(z.door,push(z),z.back);controls();map(r);why(r);gate(r);back();if(f&&$(f))$(f).focus({preventScroll:true})}
+function deal(){const R=a=>a[Math.floor(Math.random()*a.length)];z.door=R(Object.keys(DOORS));z.dir=R([1,-1]);z.vs=R(["more","more","more","less","less","as"]);z.back=Object.fromEntries(Object.entries(BACK).map(([k,b])=>[k,R(Object.keys(b[1]))]));if(Math.random()<.6)z.back.crowd="light";z.ans={};z.done=0;z.g=1;z.seed=Math.floor(Math.random()*1e5)+1;z.node="fed"}
+const NODE={1:()=>DOORS[z.door].at,2:()=>"fed",3:()=>"fed",4:()=>"real",5:()=>"spr",6:()=>"stk",7:()=>"spend"};
+const go=g=>{z.g=g;if(!blind()||z.ans[g])z.node=NODE[g]()};
+$("controls").addEventListener("change",e=>{const i=e.target.id,v=e.target.value;if(i=="c-door"){z.door=v;z.node=DOORS[v].at}else if(i=="c-dir")z.dir=+v;else if(i=="c-vs")z.vs=v;else z.back[i.slice(2)]=v;draw()});
+document.addEventListener("click",e=>{const n=e.target.closest(".nd"),b=e.target.closest("button");if(n){z.node=n.dataset.n;return draw()}if(!b||b.disabled)return;const i=b.id;
+ if(i=="mRead"){z.mode="read";z.ans={}}else if(i=="mBlind"){if(!blind()){z.mode="blind";deal()}}else if(i=="nw")deal();
+ else if(b.dataset.g)go(+b.dataset.g);else if(i=="nx")go(z.g+1);else if(i=="bk")go(z.g-1);
+ else if(b.dataset.o){const r=run(z.door,push(z),z.back),[o,c]=options(r,z.g),p=o[+b.dataset.o],ok=p==c;z.ans[z.g]={p,ok};z.done=Math.max(z.done,z.g);const t=tally[z.g]??=[0,0];t[0]+=ok;t[1]++;try{localStorage.setItem("mp-tally",JSON.stringify(tally))}catch(e){}if(!r.v&&z.g==1)z.done=7;z.node=NODE[z.g]()}
+ else if(b.dataset.q){z.ob=JSON.parse(b.dataset.q)}
+ else if(b.dataset.ob){const k=b.dataset.ob,v=+b.dataset.v;if(z.ob[k]===v)delete z.ob[k];else z.ob[k]=v}
+ else if(b.dataset.ld){z.mode="read";z.ans={};z.door=b.dataset.ld;z.dir=+b.dataset.s;z.vs="more";go(1);draw();$("story").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});return}
+ else if(i=="cp"){const r=run(z.door,push(z),z.back),A=Object.entries(z.ans),miss=A.filter(q=>!q[1].ok),d=new Date().toLocaleDateString("en-CA"),t=`${d} · Master panel, blind walk\nCase: ${story()} ${facts()}\nScore: ${A.length-miss.length} of ${A.length}\n${miss.length?"To revisit:\n"+miss.map(([k,q])=>`- Q${k} ${Q[k-1]} I said "${q.p}". Panel: "${options(r,+k)[1]}".`).join("\n"):"No misses."}`;
+  navigator.clipboard.writeText(t).then(()=>{b.textContent="Copied"}).catch(()=>{const a=document.createElement("textarea");a.value=t;a.rows=8;a.id="cptext";a.setAttribute("aria-label","Session summary to copy");a.style="width:100%;margin-top:10px;font:15px Inter,sans-serif;background:var(--deep);color:inherit";b.parentNode.after(a);a.select()});return}
+ else return;draw()});
+$("map").addEventListener("keydown",e=>{const n=e.target.closest(".nd");if(n&&(e.key=="Enter"||e.key==" ")){e.preventDefault();z.node=n.dataset.n;draw()}});
+let lw=0;const ro=new ResizeObserver(()=>{const w=$("map").clientWidth;if(w!=lw){lw=w;draw()}});
+const start=d=>{if(d&&d.door in DOORS&&d.back)z={...z,...d};draw();ro.observe($("map"))};
+window.claude?.hot?.snapshot?.(()=>z);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+</body></html>
